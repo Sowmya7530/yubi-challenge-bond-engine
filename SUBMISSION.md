@@ -2,7 +2,7 @@
 **Candidate Name:** Sree Sowmya Bainaboina
 **Institution & Roll Identifier:** 23BCE9879
 **GitHub Repository Link:** [https://github.com/Sowmya7530/yubi-challenge-bond-engine]
-**Target Commit Hash:** [FROZEN SHA]
+**Target Commit Hash:** [d213702c2eda972c5aac6c3c4e24d87255fcafca]
 
 ## 1. Problem Definition
 Price fixed-income instruments deterministically and fast: convert term sheets (day-counts, roll rules, holidays, stubs) into exact cash flows, map yield<->price, report risk, and use price elasticity of demand to set a profit-maximising quote.
