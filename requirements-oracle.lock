@@ -1,0 +1,3 @@
+# Optional: oracle cross-check only (never imported at runtime)
+-r requirements.lock
+QuantLib==1.44

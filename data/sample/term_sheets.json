@@ -1,0 +1,14 @@
+[
+  {"isin": "IN-GSEC-1", "coupon_pct": "7.10", "freq": 2, "issue_date": "2020-04-08", "maturity_date": "2029-04-08",
+   "day_count": "30/360", "bdc": "FOLLOWING", "calendar": "INDIA-SAMPLE", "yield_pct": "6.85"},
+  {"isin": "IN-CORP-1", "coupon_pct": "9.25", "freq": 4, "issue_date": "2024-06-15", "maturity_date": "2030-06-15",
+   "day_count": "ACT/365F", "bdc": "MODIFIED_FOLLOWING", "calendar": "INDIA-SAMPLE", "yield_pct": "9.60"},
+  {"isin": "IN-CORP-2", "coupon_pct": "8.75", "freq": 2, "issue_date": "2025-02-10", "maturity_date": "2031-08-31",
+   "day_count": "ACT/ACT ICMA", "bdc": "FOLLOWING", "calendar": "INDIA-SAMPLE", "eom": true, "clean_price": "99.40"},
+  {"isin": "IN-ZCB-1", "coupon_pct": "0", "freq": 2, "issue_date": "2025-01-01", "maturity_date": "2028-01-01",
+   "day_count": "ACT/ACT ISDA", "calendar": "WEEKENDS", "yield_pct": "7.40"},
+  {"isin": "IN-MONTHLY-1", "coupon_pct": "10.50", "freq": 12, "issue_date": "2025-09-25", "maturity_date": "2029-09-25",
+   "day_count": "30E/360", "calendar": "INDIA-SAMPLE", "face": "100000", "yield_pct": "10.50"},
+  {"isin": "IN-MATURED", "coupon_pct": "8.00", "freq": 2, "issue_date": "2018-01-01", "maturity_date": "2026-11-30",
+   "calendar": "WEEKENDS", "yield_pct": "7.00"}
+]
